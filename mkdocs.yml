@@ -1,0 +1,52 @@
+site_name: Sổ tay nghiệp vụ quản lý, hỗ trợ xã hội sau cai nghiện ma túy
+site_description: Tài liệu pháp luật và chuyên môn y tế hỗ trợ cán bộ tại nơi cư trú
+site_url: ""
+repo_name: So tay nghiep vu quan ly sau cai nghien ma tuy
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Chuyển sang giao diện tối
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Chuyển sang giao diện sáng
+nav:
+  - Trang chủ: index.md
+  - Pháp luật: 01-phap-luat.md
+  - Vai trò bác sĩ: 02-vai-tro-bac-si.md
+  - Đánh giá sức khỏe: 03-danh-gia-suc-khoe.md
+  - Y học nghiện: 04-y-hoc-nghien.md
+  - Sức khỏe tâm thần: 05-suc-khoe-tam-than.md
+  - Bệnh đồng mắc: 06-benh-dong-mac.md
+  - Phòng ngừa tái sử dụng: 07-phong-ngua-tai-su-dung.md
+  - Quy trình phối hợp: 08-quy-trinh-phoi-hop.md
+  - Tình huống: 09-tinh-huong.md
+  - Biểu mẫu: 10-bieu-mau.md
+  - Nguồn tham khảo: 11-nguon-tham-khao.md
+docs_dir: docs
+site_dir: site
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+plugins:
+  - search
